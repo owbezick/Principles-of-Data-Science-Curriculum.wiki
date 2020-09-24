@@ -1,7 +1,6 @@
 ### R  
-1. [R For Data Science](https://r4ds.had.co.nz/)
-    + [Wrangle](https://r4ds.had.co.nz/wrangle-intro.html)
-    + [Program](https://r4ds.had.co.nz/program-intro.html)
+1. [Hands on Programming with R](https://rstudio-education.github.io/hopr/)
+2. [R For Data Science](https://r4ds.had.co.nz/)
 2. [Advanced R](https://adv-r.hadley.nz/)
     + [Advanced R Solutions](https://advanced-r-solutions.rbind.io/)
 
@@ -23,14 +22,9 @@
 
 ### Cheat Sheets
 * [All](https://rstudio.com/resources/cheatsheets/)
-* [Base R](https://rstudio.com/wp-content/uploads/2016/10/r-cheat-sheet-3.pdf)
-* [R Markdown](https://rstudio.com/wp-content/uploads/2015/02/rmarkdown-cheatsheet.pdf)
 
 ### Packages
 * [R Packages](https://r-pkgs.org/)
 
 ## Other
 * [Reprex](https://www.tidyverse.org/help/#reprex)
-* [renv](https://rstudio.github.io/renv/)
-* [config](https://github.com/rstudio/config)
-* [googlesheets4](https://googlesheets4.tidyverse.org/articles/googlesheets4.html)
