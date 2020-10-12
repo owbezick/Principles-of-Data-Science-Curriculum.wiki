@@ -1,3 +1,3 @@
 # Prerequisites
-* 0
+* 0: [Getting the Fundamentals] (https://github.com/owbezick/Standardized-Data-Science-Curriculum/wiki/Prerequisite-0:-Getting-The-Fundamentals)
 * 1
