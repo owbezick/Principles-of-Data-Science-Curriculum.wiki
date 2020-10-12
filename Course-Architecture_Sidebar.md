@@ -4,9 +4,9 @@
 * 1: Getting Inspired
 
 ## Modules:
-* 1: Getting Started
-* 2: Getting Data and Visuals
-* 3: Getting in Production
+* 0: Getting Started
+* 1: Getting Data and Visuals
+* 2: Getting in Production
 
 ## Activities:
 * 0: Exploration
