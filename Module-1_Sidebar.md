@@ -1,1 +1,2 @@
-test mod 1 sidebar
+# test mod 1 sidebar
+beep
