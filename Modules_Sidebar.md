@@ -1,6 +1,4 @@
-# Course Architecture
-
-## Modules:
+# Modules:
 * Inspiration
 * The Fundamentals
 * Data Wrangling and Visualization
