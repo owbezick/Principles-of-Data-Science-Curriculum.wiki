@@ -1,1 +1,2 @@
-Owen
+# Inspiration
+This module is meant to inspire you to gain a passion in data analytics and visualization. It will showcase a Shiny Dashboard which features many of the visualizations you will learn throughout this course, as well as start you off with some simple visualizations which will have an immediate payoff.
