@@ -1,2 +1,0 @@
-# Getting Inspired
-In this prerequisite activity, you will see an example of a project you will be able to implement after completion of the course's modules. You will also explore a variety of other open source projects on the Github.
