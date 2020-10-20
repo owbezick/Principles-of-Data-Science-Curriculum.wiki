@@ -1,5 +1,5 @@
 # Modules:
-* Inspiration
-* The Fundamentals
-* Data Wrangling and Visualization
-* Publishing Work
+1. Inspiration
+2. The Fundamentals
+3. Data Wrangling and Visualizations
+4. Publishing Work
