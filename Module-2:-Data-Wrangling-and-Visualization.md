@@ -4,7 +4,7 @@ In this module, you will learn the basics of wrangling data and visualizing it t
 ## Learning
 ### Visualizing Data
 Some copy about visualizing data (can probably paraphrase from r4ds)
-
+[answers](https://jrnold.github.io/r4ds-exercise-solutions/data-visualisation.html)
 Read [r4ds chapter 3](https://r4ds.had.co.nz/data-visualisation.html)
 
 After reading and completing the exercises, go to this directory and compare your code to our examples.
