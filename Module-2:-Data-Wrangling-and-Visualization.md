@@ -1,17 +1,18 @@
 # Data Wrangling and Visualization
-In this module, you will learn the basics of wrangling data and visualizing it to glean hidden insights. You will go from a dirty dataset that cannot be visualized well, to a clean data set that you can visualize in many different ways to illustrate an insight in the data.
+In this module, you will learn the basics of wrangling data and visualizing it to glean hidden insights. You will go from a messy dataset that cannot be visualized well, to a clean data set that you can visualize in many different ways to illustrate an insight of the data.
 
 ## Learning
 ### Visualizing Data
-Some copy about visualizing data (can probably paraphrase from r4ds)
-[answers](https://jrnold.github.io/r4ds-exercise-solutions/data-visualisation.html)
-Read [r4ds chapter 3](https://r4ds.had.co.nz/data-visualisation.html)
+This section will teach you how to visualize your data using **ggplot2**. R has several systems for making graphs, but ggplot2 is one of the more intuitive and manageable. You provide the data, tell **ggplot2** how to map variables to aesthetics, what graphical primitives to use, and it takes care of the details.
 
-After reading and completing the exercises, go to this directory and compare your code to our examples.
+Tasks:
+* Read [R for Data Science, chapter 3: Data visualization](https://r4ds.had.co.nz/data-visualisation.html)
+* After reading and completing the exercises, check your answers [here](https://jrnold.github.io/r4ds-exercise-solutions/data-visualisation.html) or visit our directory 
+* If you want to dive deeper into the world of **ggplot2**, try [this](https://r4ds.had.co.nz/graphics-for-communication.html) exercise to sharpen your skills
 
-Then for extra fun do [this](https://r4ds.had.co.nz/graphics-for-communication.html)
 
 ### Data
+
 [Data transformations](https://r4ds.had.co.nz/transform.html)
 [Data wrangling (importing and tidying)](https://r4ds.had.co.nz/wrangle-intro.html) - skip 13,14,15 unless you want to learn more.
 
