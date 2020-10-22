@@ -25,6 +25,7 @@ Tasks:
 * Read [R for Data Science, chapter 10: Tibbles](https://r4ds.had.co.nz/tibbles.html), and check your work from the exercises [here](https://jrnold.github.io/r4ds-exercise-solutions/tibbles.html)
 * Read [R for Data Science, chapter 11: Data Import](https://r4ds.had.co.nz/data-import.html), and check your work from the exercises [here](https://jrnold.github.io/r4ds-exercise-solutions/data-import.html)
 * Read [R for Data Science, chapter 12: Tidy Data](https://r4ds.had.co.nz/tidy-data.html), and check your work from the exercises [here](https://jrnold.github.io/r4ds-exercise-solutions/tidy-data.html)
+* Read [R for Data Science, chapter 16: Dates and Times](https://r4ds.had.co.nz/dates-and-times.html), and check your work from the exercises [here](https://jrnold.github.io/r4ds-exercise-solutions/dates-and-times.html)
 * Optional: if you want to dive deeper into techniques to wrangle with data, read chapters [13: Relational Data](https://r4ds.had.co.nz/relational-data.html), [14: Strings](https://r4ds.had.co.nz/strings.html), and [15: Factors](https://r4ds.had.co.nz/factors.html)
 
 
