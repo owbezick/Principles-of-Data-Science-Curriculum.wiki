@@ -9,7 +9,7 @@ Read [r4ds chapter 3](https://r4ds.had.co.nz/data-visualisation.html)
 
 After reading and completing the exercises, go to this directory and compare your code to our examples.
 
-Then for extra fun do (this)[https://r4ds.had.co.nz/graphics-for-communication.html]
+Then for extra fun do [this](https://r4ds.had.co.nz/graphics-for-communication.html)
 
 ### Data
 [Data transformations](https://r4ds.had.co.nz/transform.html)
