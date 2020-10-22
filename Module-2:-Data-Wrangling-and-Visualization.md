@@ -15,7 +15,7 @@ Then for extra fun do [this](https://r4ds.had.co.nz/graphics-for-communication.h
 [Data transformations](https://r4ds.had.co.nz/transform.html)
 [Data wrangling (importing and tidying)](https://r4ds.had.co.nz/wrangle-intro.html) - skip 13,14,15 unless you want to learn more.
 
-## Activities Using Census Data
+## Activities Using [Census Data](https://walker-data.com/tidycensus/articles/basic-usage.html)
 ### Graph networks
 ### Maps
   + tmap
