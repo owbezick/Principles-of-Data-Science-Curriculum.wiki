@@ -8,13 +8,25 @@ This section will teach you how to visualize your data using **ggplot2**. R has 
 Tasks:
 * Read [R for Data Science, chapter 3: Data visualization](https://r4ds.had.co.nz/data-visualisation.html)
 * After reading and completing the exercises, check your answers [here](https://jrnold.github.io/r4ds-exercise-solutions/data-visualisation.html) or visit our directory 
-* If you want to dive deeper into the world of **ggplot2**, try [this](https://r4ds.had.co.nz/graphics-for-communication.html) exercise to sharpen your skills
+* Optional: If you want to dive deeper into the world of **ggplot2**, try [this](https://r4ds.had.co.nz/graphics-for-communication.html) exercise to sharpen your skills
 
 
 ### Data
+Visualization is an important tool to gain insight on the data, because it is unlikely that you get the data in exactly the right form for your analysis. Often you’ll need to create some new variables or summaries, or even rename the variables or reorder the observations in order to make the data trends more clear. This chapter will teach out how to transform data using the **dplyr** package, so you can do everything we just described and more!
 
-[Data transformations](https://r4ds.had.co.nz/transform.html)
-[Data wrangling (importing and tidying)](https://r4ds.had.co.nz/wrangle-intro.html) - skip 13,14,15 unless you want to learn more.
+Tasks:
+* Read [R for Data Science, chapter 5: Data Transformation](https://r4ds.had.co.nz/transform.html)
+* After reading and completing the exercises, check your answers [here](https://jrnold.github.io/r4ds-exercise-solutions/transform.html)
+
+
+Additionally, you’ll learn about data wrangling, which includes importing your data, tidying it up, and transforming it for your analysis.  Data wrangling is very important: without it you can’t work with your own data! While we've already touched on data transformation, in this section you'll have the option to learn more about ways to clean up the data for downstream use, such as answering an analytical question.
+
+Tasks:
+* Read [R for Data Science, chapter 10: Tibbles](https://r4ds.had.co.nz/tibbles.html), and check your work from the exercises [here](https://jrnold.github.io/r4ds-exercise-solutions/tibbles.html)
+* Read [R for Data Science, chapter 11: Data Import](https://r4ds.had.co.nz/data-import.html), and check your work from the exercises [here](https://jrnold.github.io/r4ds-exercise-solutions/data-import.html)
+* Read [R for Data Science, chapter 12: Tidy Data](https://r4ds.had.co.nz/tidy-data.html), and check your work from the exercises [here](https://jrnold.github.io/r4ds-exercise-solutions/tidy-data.html)
+* Optional: if you want to dive deeper into techniques to wrangle with data, read chapters [13: Relational Data](https://r4ds.had.co.nz/relational-data.html), [14: Strings](https://r4ds.had.co.nz/strings.html), and [15: Factors](https://r4ds.had.co.nz/factors.html)
+
 
 ## Activities Using [Census Data](https://walker-data.com/tidycensus/articles/basic-usage.html)
 ### Graph networks
