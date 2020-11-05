@@ -4,7 +4,7 @@ In this module, you will learn how to publish your work using RMarkdown & Shiny.
 ## Learning
 ### Shiny
 
-This section will teach you how to create a Shiny application. Shiny is an R package that allows you to create and publish interactive applications without knowledge of HTML code. R has several systems for making graphs, but ggplot2 is one of the more intuitive and manageable. You will learn to love Shiny for its ease of use and polished final product. 
+This section will teach you how to create a Shiny application. Shiny is an R package that allows you to create and publish interactive applications without knowledge of HTML code. You will learn to love Shiny for its ease of use and polished final product. 
 
 Tasks:
 * Read [Mastering Shiny, chapter 2: Your first Shiny App](https://mastering-shiny.org/basic-app.html), and check your work from the exercises [here](https://mastering-shiny-solutions.org/your-first-shiny-app.html)
