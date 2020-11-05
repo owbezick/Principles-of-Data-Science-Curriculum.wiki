@@ -14,6 +14,10 @@ Tasks:
 
 ### RMarkdown
 
+This chapter will teach you how to R Markdown, an output format that allows you to combine text, code, and results. R Markdown supports outputs such as PDFs, Word documents, and many others. 
+
+Tasks:
+* Read [R for Data Science, chapter 27: R Markdown](https://r4ds.had.co.nz/r-markdown.html), and check your work from the exercises [here](https://jrnold.github.io/r4ds-exercise-solutions/r-markdown.html)
 
 
 ## Activity
