@@ -8,7 +8,8 @@ This section will teach you how to create a Shiny application. Shiny is an R pac
 
 Tasks:
 * Read [Mastering Shiny, chapter 2: Your first Shiny App](https://mastering-shiny.org/basic-app.html), and check your work from the exercises [here.](https://mastering-shiny-solutions.org/your-first-shiny-app.html)
-* Read [Mastering Shiny, chapter 3: Basic UI](https://mastering-shiny.org/basic-ui.html), and check your work from the exercises [here.](https://mastering-shiny-solutions.org/basic-ui.html)
+* Read [Mastering Shiny, chapter 3: Basic UI](https://mastering-shiny.org/basic-ui.html), and check your work from the exercises [here.](https://mastering-shiny-solutions.org/basic-ui.html)  
+    
     Exercise Notes:
    + Hint: In the exercises for 3.2, run ?textInput or ?sliderInput to view the corresponding documentation.
    + Note: On exercise 2 from 3.3, disabling searching also disables filtering. Also, given a recent revision of the textbook, the solution to exercise 2 from 3.3 is listed as exercise 3 from 3.3 in the solutions textbook. 
