@@ -15,8 +15,10 @@ Tasks:
    + 3.3 #2 - Note: Disabling searching also disables filtering. Also, given a recent revision of the textbook, the solution to this exercise is listed as exercise 3 from 3.3 in the solutions textbook. 
    + 3.4 #1 - Note: Keep in mind that the width of each row must add up to 12. You can check your answers to this exercise [here.](https://drewdibble.shinyapps.io/Supplemental_Solution/)
    + 3.4 #2,3 - Note: Given the recent revision of the textbook, these solutions are listed as exercise 1 and 2 respectively from 3.4 in the solutions textbook.
-   + 3.4 #6 - Note: Do not complete this exercise as it is unclear. 
-* Read [Mastering Shiny, chapter 4: Basic Reactivity](https://mastering-shiny.org/basic-reactivity.html), and check your work from the exercises [here.](https://mastering-shiny-solutions.org/basic-reactivity.html)
+* Read [Mastering Shiny, chapter 4: Basic Reactivity](https://mastering-shiny.org/basic-reactivity.html), and check your work from the exercises [here.](https://mastering-shiny-solutions.org/basic-reactivity.html)  
+
+    Exercise Notes:
+  + 3.4 #6 - Note: Do not complete this exercise as it is unclear. 
 
 
 
