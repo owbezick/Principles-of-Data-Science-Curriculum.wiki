@@ -9,14 +9,12 @@ This section will teach you how to create a Shiny application. Shiny is an R pac
 Tasks:
 * Read [Mastering Shiny, chapter 2: Your first Shiny App](https://mastering-shiny.org/basic-app.html), and check your work from the exercises [here.](https://mastering-shiny-solutions.org/your-first-shiny-app.html)
 * Read [Mastering Shiny, chapter 3: Basic UI](https://mastering-shiny.org/basic-ui.html), and check your work from the exercises [here.](https://mastering-shiny-solutions.org/basic-ui.html)  
-    
     Exercise Notes:
    + 3.2 - Hint: Run ?textInput or ?sliderInput to view the necessary documentation.
    + 3.3 #2 - Note: Disabling searching also disables filtering. Also, given a recent revision of the textbook, the solution to this exercise is listed as exercise 3 from 3.3 in the solutions textbook. 
    + 3.4 #1 - Note: Keep in mind that the width of each row must add up to 12. You can check your answers to this exercise [here.](https://drewdibble.shinyapps.io/Supplemental_Solution/)
    + 3.4 #2,3 - Note: Given the recent revision of the textbook, these solutions are listed as exercise 1 and 2 respectively from 3.4 in the solutions textbook.
 * Read [Mastering Shiny, chapter 4: Basic Reactivity](https://mastering-shiny.org/basic-reactivity.html), and check your work from the exercises [here.](https://mastering-shiny-solutions.org/basic-reactivity.html)  
-
     Exercise Notes:
   + 3.4 #6 - Note: Do not complete this exercise as it is unclear. 
 
@@ -28,7 +26,7 @@ This chapter will teach you how to R Markdown, an output format that allows you 
 
 Tasks:
 * Read sections 1, 2, and 3 from [R for Data Science, chapter 27: R Markdown](https://r4ds.had.co.nz/r-markdown.html), and check your work from the exercises [here.](https://jrnold.github.io/r4ds-exercise-solutions/r-markdown.html)  
-Exercise Notes:
+    Exercise Notes:
     + 27.3 #2 - Note: Use [R Markdown Cheat Sheet 2.0](https://rstudio.com/wp-content/uploads/2016/03/rmarkdown-cheatsheet-2.0.pdf) for help on writing footnotes.
 
 
