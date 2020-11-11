@@ -1,2 +1,4 @@
 # Inspiration
 This module - more of a demo - is meant to demonstrate some outcomes that one will be able to produce after proper completion of this course. Click on this link to view an interactive dashboard which features a few of the graphs that will be taught. Additionally, explore this gallery of other open-source dashboards.
+
+After viewing these examples, take some time to think about what you would like to create! What data-driven questions would you like to answer? What visualizations would you like to create? Look through some of the code, too, if you are up for it. Although it may look complicated now, with the resources provided in this repository, practice, and patience, they will all become possibilities for you to create on your own!
