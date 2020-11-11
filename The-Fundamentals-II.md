@@ -1,11 +1,11 @@
-# The Fundamentals
-In this module, you will learn the basics of the R programming language and the RStudio Integrated Development Environment (IDE) through a hands on programming project. You will also learn how to utilize R's documentation, help pages, and extra resources like stack overflow. 
+# The Fundamentals II
+In this page, you will learn the basics of the R programming language and the RStudio Integrated Development Environment (IDE) through a hands on programming project. You will also learn how to utilize R's documentation, help pages, and extra resources like stack overflow. 
 
 ## HOPR Activity & Annotated Answer Key
 [Here is the link to the HOPR chapter containing the activity.](https://rstudio-education.github.io/hopr/basics.html)
-The more concise, annotated key can be found in the activities folder.
-## Documentation & Stack overflow resources
+A concise, annotated answer key can be found in the activities folder.
 
+## Documentation & Stack overflow resources
 Throughout this course, there will be additional activities that you can do. However, successful completion of these activities will require an understanding of how to use the R documentation & stack overflow. The goal of this course is not to teach you everything you need to know in R, rather, teach you the fundamentals and how to expand on them **on your own!**
 
 This page supplements the information found in *Hands-On Programming with R* Section 3.2. 
