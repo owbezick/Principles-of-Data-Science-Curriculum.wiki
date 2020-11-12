@@ -8,7 +8,7 @@ Typically, one would start with messy data, clean it, and then visualize it; How
 
 R has several packages for creating graphs, but on this page, we are going to focus on **ggplot2**. It is included in the TidyVerse and is relatively intuitive and manageable. You provide the data, tell ggplot2 how to map variables to aesthetics, what graphical primitives to use, and it takes care of the details.
 
-[R for Data Science, chapter 3: Data visualization](https://r4ds.had.co.nz/data-visualisation.html) focuses on, you guessed it, data visualization! In this chapter you will take the question: "Do cars with big engines use more fuel than cars with small engines? You probably already have an answer, but try to make your answer precise. What does the relationship between engine size and fuel efficiency look like? Is it positive? Negative? Linear? Nonlinear?"
+[R for Data Science, chapter 3: Data visualization](https://r4ds.had.co.nz/data-visualisation.html) focuses on, you guessed it, data visualization! In this chapter you will answer the question: "Do cars with big engines use more fuel than cars with small engines? You probably already have an answer, but try to make your answer precise. What does the relationship between engine size and fuel efficiency look like? Is it positive? Negative? Linear? Nonlinear?" 
 
 We suggest reading the entirety of this chapter. It's a big one. Also, **code along with Hadley and do the exercises**. Trust us when we say that is the only way this information will stick with you and you will also gain a nice repository of work to look at when you want to graph something on your own.
 
