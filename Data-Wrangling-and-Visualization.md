@@ -37,8 +37,6 @@ Tasks:
 * Optional: if you want to dive deeper into techniques to wrangle with data, read chapters [13: Relational Data](https://r4ds.had.co.nz/relational-data.html), [14: Strings](https://r4ds.had.co.nz/strings.html), and [15: Factors](https://r4ds.had.co.nz/factors.html)
 
 
-## Activities Using [Census Data](https://walker-data.com/tidycensus/articles/basic-usage.html)
-### Graph networks
-### Maps
-  + tmap
-  + leaflet
+## Activities
+* [Map Activity]
+* [Graph Network Activity]
