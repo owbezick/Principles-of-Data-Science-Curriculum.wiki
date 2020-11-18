@@ -38,5 +38,5 @@ Tasks:
 
 
 ## Activities
-* [Map Activity]
-* [Graph Network Activity]
+* [Map Activity](https://github.com/owbezick/Principles-of-Data-Science-Curriculum/blob/master/Activities/Map%20Activity/map_activity.pdf)
+* [Graph Network Activity](https://github.com/owbezick/Principles-of-Data-Science-Curriculum/blob/master/Activities/Graph%20Network%20Activity/graph_networks.pdf)
