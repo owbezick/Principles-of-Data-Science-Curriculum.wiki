@@ -34,4 +34,4 @@ Tasks:
 ### Publishing your visuals!
 [R Markdown Activity](https://github.com/owbezick/Principles-of-Data-Science-Curriculum/blob/master/Activities/Publishing%20Activities/RMarkdownActivity.pdf)
 
-[Shiny Activity](https://github.com/owbezick/Principles-of-Data-Science-Curriculum/master/inspo/Activities/Publishing%20Activities/ShinyActivity.pdf)
+[Shiny Activity](https://github.com/owbezick/Principles-of-Data-Science-Curriculum/blob/master/Activities/Publishing%20Activities/ShinyActivity.pdf)
